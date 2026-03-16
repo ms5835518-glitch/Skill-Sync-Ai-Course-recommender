@@ -1,0 +1,53 @@
+{
+  "users": [
+    {
+      "email": "ms5835518@gmail.com",
+      "full_name": "madhusudhan R",
+      "salt": "b256fbd3560ba2912551629a8456e05e",
+      "password_hash": "14032e8c6fd082faa7cbadc7bab2b67cf682eaa02e2311c107e66f6bb7ca39c8",
+      "role": "user"
+    },
+    {
+      "email": "debug.test@example.com",
+      "full_name": "Debug Test",
+      "salt": "87baa0567404412268d7e296259b3bb0",
+      "password_hash": "e39a787acd3af40d53bc46f3cf44858e345d0f20ad453f80d46262c366f4cffb",
+      "role": "user"
+    },
+    {
+      "email": "rmadhusudhan568@gmail.com",
+      "full_name": "madhusudhan",
+      "salt": "6140eb9f9219fb86f1d2ce54a4fc7fb7",
+      "password_hash": "4c0290b2017a70da5929e55d25506f3f80864f130d5c2eb4dc9c92dfdfe0a3d3",
+      "role": "user"
+    },
+    {
+      "email": "madhu",
+      "full_name": "madhusudhan",
+      "salt": "e718830c3996b4003ed731a0d6405ebd",
+      "password_hash": "216a6d6a6e43a4579b11e364f5c0ba74010f90b7218ca639ce108e367696aa9b",
+      "role": "user"
+    },
+    {
+      "email": "madhusudhan",
+      "full_name": "madhusudhan",
+      "salt": "0d24406fa4f7c5149c8208b95215dccc",
+      "password_hash": "2edad1b95f830366185ac4aa7d76629f4e906c7ffa13a9577ec120cb8e376706",
+      "role": "user"
+    },
+    {
+      "email": "madhuu",
+      "full_name": "madhusudhan",
+      "salt": "fcca156c3f1d7a5bd73eec64ce167dc0",
+      "password_hash": "1f9bf71f12003b58462cea08a1822c8a0b1ebbccec98c2af41959250a89db112",
+      "role": "user"
+    },
+    {
+      "email": "madhu@gmail.com",
+      "full_name": "madhusudhan rA",
+      "salt": "8f805512955b84e5a9ba794fb10db5e5",
+      "password_hash": "75fcd8a4a6e6f0e5569776bee07d9594f0849cb2430f808b6b67d11afbfc17d7",
+      "role": "user"
+    }
+  ]
+}
